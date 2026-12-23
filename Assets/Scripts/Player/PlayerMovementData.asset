@@ -15,10 +15,11 @@ MonoBehaviour:
   maxSpeed: 5.27
   groundAcceleration: 13.86
   groundDeceleration: 19.8
-  maxAirSpeed: 0
-  airAcceleration: 0
-  airDeceleration: 0
-  gravity: 0
+  maxAirSpeed: 5.17
+  airAcceleration: 15.6
+  airDeceleration: 4.4
+  gravity: 49.2
+  jumpHeight: 2.52
   groundLayer:
     serializedVersion: 2
     m_Bits: 8

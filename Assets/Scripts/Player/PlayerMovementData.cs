@@ -11,7 +11,10 @@ public class PlayerMovementData : ScriptableObject
     [Range(0f, 20f)] public float maxAirSpeed;
     [Range(0f, 50f)] public float airAcceleration;
     [Range(0f, 50f)] public float airDeceleration;
-    [Range(0f, 20f)] public float gravity;
+    [Range(0f, 70f)] public float gravity;
+
+    [Header("Jump")]
+    [Range(0f, 6f)] public float jumpHeight;
     [Header("Backend Variables")]
     public LayerMask groundLayer;
     [Range(0f, 2f)] public float groundRaycastLength;

@@ -230,7 +230,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 07bdb475a98496c4eaa2be58488d1e61, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  playerMovementData: {fileID: 11400000, guid: a8e870fc315a22a47a153baf4335541a, type: 2}
+  moveStats: {fileID: 11400000, guid: a8e870fc315a22a47a153baf4335541a, type: 2}
   inputManager: {fileID: 1145998271}
 --- !u!1 &69777562
 GameObject:
